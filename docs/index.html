@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>magnitudle, estimation helpers for Python</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{font-family:system-ui,sans-serif;max-width:44rem;margin:3rem auto;padding:0 1rem;line-height:1.6;color:#1c2430}code{background:#eef1f5;padding:.1em .35em;border-radius:.3em}pre{background:#0f1722;color:#e8eef7;padding:1rem;border-radius:.6rem;overflow:auto}</style>
+</head><body>
+<h1>magnitudle</h1>
+<p>Estimation helpers for Python: Fermi decomposition, order-of-magnitude rounding, scale conversions, and error-band scoring for size guesses. Install with <code>pip install magnitudle</code>.</p>
+<pre>from magnitudle import score_guess, describe_score
+
+print(describe_score(score_guess(0.9, 1.067)))
+# guessed 0.9, actual 1.067: very close (under by 1.19x), 80 points</pre>
+<p>Practice daily with the free estimation game at <a href="https://www.magnitudle.net/">magnitudle</a>. Source and issues live in the GitHub repository linked from the package page.</p>
+</body></html>
